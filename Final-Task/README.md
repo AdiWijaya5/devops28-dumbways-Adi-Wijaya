@@ -1,44 +1,40 @@
-# Final Task Bootcamp DumbWays DevOps - Adi Wijaya
+# Final Task DumbWays DevOps Bootcamp - Adi Wijaya
 
-Repositori ini berisi kumpulan Final Taks
+This repository contains a collection of Final Tasks from the DevOps Engineering Bootcamp.
 
-# Dumbmerch Project - Deployment & Architecture Guide
+## DumbMerch Project - Deployment & Architecture Guide
 
-Dokumentasi ini berisi panduan arsitektur, spesifikasi lingkungan, dan tata cara deployment aplikasi **Dumbmerch** yang terbagi ke dalam 3 server terpisah (Gateway, Appserver, dan Database).
-
----
-
-## 🏗️ Topologi & Pembagian Server
-
-Sistem ini dibagi menjadi tiga server utama agar lebih aman, terstruktur, dan terisolasi:
-
-1. **Server Gateway (`gateway`)**
-   * **Komponen**: Web Server (Nginx/Reverse Proxy) & **Docker Private Registry** (Ber-SSL HTTPS / Tanpa Password).
-   * **Fungsi**: Sebagai pintu masuk trafik utama pengguna dan pusat penyimpanan *image* Docker.
-2. **Server Appserver (`appserver`)**
-   * **Komponen**: Node.js (v18) & Golang (v1.21).
-   * **Fungsi**: Tempat melakukan *build* Docker image untuk Frontend (`fe-dumbmerch`) dan Backend (`be-dumbmerch`) serta menjalankan container aplikasi.
-3. **Server Database (`database`)**
-   * **Komponen**: PostgreSQL.
-   * **Fungsi**: Dikhususkan khusus untuk penyimpanan data aplikasi.
+This documentation provides an architectural overview, environment specifications, and deployment procedures for the **DumbMerch** application, which is distributed across three separate servers (`Gateway`, `Appserver`, and `Database`).
 
 ---
 
+## 🏗️ Server Topology & Architecture
 
-## 📂 Daftar Final Task & Navigasi 
+The system is divided into three primary servers to ensure better security, structure, and isolation:
 
-| Project | Tahapan | Status |
+1. **Gateway Server (`gateway`)**
+   * **Components:** Web Server (Nginx / Reverse Proxy) & **Docker Private Registry** (HTTPS SSL-enabled / Passwordless).
+   * **Role:** Acts as the primary entry point for user traffic and serves as the centralized Docker image storage.
+2. **Appserver (`appserver`)**
+   * **Components:** Node.js (v18) & Golang (v1.21).
+   * **Role:** Handles Docker image builds for the Frontend (`fe-dumbmerch`) and Backend (`be-dumbmerch`), as well as running the application containers.
+3. **Database Server (`database`)**
+   * **Components:** PostgreSQL.
+   * **Role:** Dedicated exclusively to application data storage.
+
+---
+
+## 📂 Final Task List & Navigation
+
+| Project | Stage | Status |
 | :--- | :--- | :--- |
-| **[Project-1](./01-Provisioning)** | Provisioning | Selesai |
-| **[Project-2](./02-Repository)** | Repository  | Selesai |
-| **[Project-3](./03-Servers)** | Servers | Selesai |
-| **[Project-4](./04-Docker-Registry-Private)** | Docker Registry Private  | Selesai |
-| **[Project-5](./05-Deployment-Apps)** | Deployment Apps | Selesai |
-| **[Project-6](./06-CICD)** | CICD  | Selesai |
-| **[Project-7](./07-Testing)** | Testing | Selesai |
-| **[Project-8](./08-Monitoring)** | Monitoring | Selesai |
-| **[Project-9](./09-Web-Server)** | Web Server | Selesai |
-| **[Project-10](./10-Kubernetes)** | Kubernetes | Selesai |
-
-
----
+| **[Project-1](./01-Provisioning)** | Provisioning | Completed |
+| **[Project-2](./02-Repository)** | Repository | Completed |
+| **[Project-3](./03-Servers)** | Servers | Completed |
+| **[Project-4](./04-Docker-Registry-Private)** | Private Docker Registry | Completed |
+| **[Project-5](./05-Deployment-Apps)** | Application Deployment | Completed |
+| **[Project-6](./06-CICD)** | CI/CD | Completed |
+| **[Project-7](./07-Testing)** | Testing | Completed |
+| **[Project-8](./08-Monitoring)** | Monitoring | Completed |
+| **[Project-9](./09-Web-Server)** | Web Server | Completed |
+| **[Project-10](./10-Kubernetes)** | Kubernetes | Completed |
