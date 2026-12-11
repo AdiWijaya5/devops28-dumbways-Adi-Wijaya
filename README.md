@@ -1,7 +1,6 @@
 <div align="center">
 
 # DUMBWAYS DEVOPS BOOTCAMP 
-## ADI WIJAYA
 
 ### `TECHNICAL DOCUMENTATION`
 
