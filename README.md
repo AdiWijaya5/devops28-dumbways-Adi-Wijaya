@@ -48,16 +48,16 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Project | Description | Tech Stack / Tools | Stage | Status |
 | :--- | :--- | :--- | :---: | :---: |
-| **[Project-1](./Project-1)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
-| **[Project-2](./Project-2)** | Linux Server Introduction & Basic Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
-| **[Project-3](./Project-3)** | Remote Server Access (SSH) & Advanced Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
-| **[Project-4](./Project-4)** | Version Control Setup with Git & GitHub in Ubuntu | `WSL Local Server`, `Git`, `GitHub` | Stage 1 | ✅ Done |
-| **[Project-5](./Project-5)** | Multi-Runtime Application Deployment on Server | `Local Server`, `Node.js`, `Python`, `Go` | Stage 1 | ✅ Done |
-| **[Project-6](./Project-6)** | Web Server & Reverse Proxy Configuration | `Local Server`, `Nginx`, `Node.js`, `Express.js` | Stage 1 | ✅ Done |
-| **[Project-7](./Project-7)** | Cloud Computing Fundamentals & Database Deployment | `AWS`, `MySQL`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
-| **[Project-8](./Project-8)** | Containerization & Automated CI/CD Pipeline | `AWS`, `Docker`, `Jenkins`, `GitHub Actions`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
-| **[Project-9](./Project-9)** | Infrastructure Automation, Configuration & System Monitoring | `AWS`, `Terraform`, `Ansible`, `Prometheus`, `Grafana`, `Node Exporter` | Stage 2 | ✅ Done |
-| **[Project-10](./Project-10)** | Kubernetes Cluster Setup & WaysHub Deployment | `AWS`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
+| **[Project-1](./Task-Week-1)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
+| **[Project-2](./Task-Week-2)** | Linux Server Introduction & Basic Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
+| **[Project-3](./Task-Week-3)** | Remote Server Access (SSH) & Advanced Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
+| **[Project-4](./Task-Week-4)** | Version Control Setup with Git & GitHub in Ubuntu | `WSL Local Server`, `Git`, `GitHub` | Stage 1 | ✅ Done |
+| **[Project-5](./Task-Week-5)** | Multi-Runtime Application Deployment on Server | `Local Server`, `Node.js`, `Python`, `Go` | Stage 1 | ✅ Done |
+| **[Project-6](./Task-Week-6)** | Web Server & Reverse Proxy Configuration | `Local Server`, `Nginx`, `Node.js`, `Express.js` | Stage 1 | ✅ Done |
+| **[Project-7](./Task-Week-7)** | Cloud Computing Fundamentals & Database Deployment | `AWS`, `MySQL`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
+| **[Project-8](./Task-Week-8)** | Containerization & Automated CI/CD Pipeline | `AWS`, `Docker`, `Jenkins`, `GitHub Actions`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
+| **[Project-9](./Task-Week-9)** | Infrastructure Automation, Configuration & System Monitoring | `AWS`, `Terraform`, `Ansible`, `Prometheus`, `Grafana`, `Node Exporter` | Stage 2 | ✅ Done |
+| **[Project-10](./Task-Week-10)** | Kubernetes Cluster Setup & WaysHub Deployment | `AWS`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
 | **[Final Task](./Final%20Task)** | End-to-End Staging & Production Deployment (DumbMerch) | `AWS`, `Kubernetes`, `CI/CD`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` | Final Stage 2 | ✅ Done |
 
 ---
