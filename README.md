@@ -37,7 +37,7 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Project | Key Highlights & Architecture | Tech Stack |
 | :--- | :--- | :--- |
-| **[DumbMerch](./Final%20Task)** | Full-stack e-commerce production & staging deployment featuring automated CI/CD pipelines, image vulnerability scanning, code quality analysis, Kubernetes orchestration, and real-time observability. | `AWS`, `Kubernetes (K3s)`, `Helm`, `CI/CD`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` |
+| **[DumbMerch](./Final-Task)** | Full-stack e-commerce production & staging deployment featuring automated CI/CD pipelines, image vulnerability scanning, code quality analysis, Kubernetes orchestration, and real-time observability. | `AWS`, `Kubernetes (K3s)`, `Helm`, `CI/CD`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` |
 | **[WaysHub](./Project-10)** | Multi-service full-stack application deployment on AWS cloud using Kubernetes (K3s), Helm package management, and automated SSL/TLS routing. | `AWS`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` |
 
 ---
@@ -49,16 +49,16 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 | Project | Description | Tech Stack / Tools | Stage | Status |
 | :--- | :--- | :--- | :---: | :---: |
 | **[Project-1](./Task-Week-01)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
-| **[Project-2](./Task-Week-2)** | Linux Server Introduction & Basic Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
-| **[Project-3](./Task-Week-3)** | Remote Server Access (SSH) & Advanced Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
-| **[Project-4](./Task-Week-4)** | Version Control Setup with Git & GitHub in Ubuntu | `WSL Local Server`, `Git`, `GitHub` | Stage 1 | ✅ Done |
-| **[Project-5](./Task-Week-5)** | Multi-Runtime Application Deployment on Server | `Local Server`, `Node.js`, `Python`, `Go` | Stage 1 | ✅ Done |
-| **[Project-6](./Task-Week-6)** | Web Server & Reverse Proxy Configuration | `Local Server`, `Nginx`, `Node.js`, `Express.js` | Stage 1 | ✅ Done |
-| **[Project-7](./Task-Week-7)** | Cloud Computing Fundamentals & Database Deployment | `AWS`, `MySQL`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
-| **[Project-8](./Task-Week-8)** | Containerization & Automated CI/CD Pipeline | `AWS`, `Docker`, `Jenkins`, `GitHub Actions`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
-| **[Project-9](./Task-Week-9)** | Infrastructure Automation, Configuration & System Monitoring | `AWS`, `Terraform`, `Ansible`, `Prometheus`, `Grafana`, `Node Exporter` | Stage 2 | ✅ Done |
+| **[Project-2](./Task-Week-02)** | Linux Server Introduction & Basic Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
+| **[Project-3](./Task-Week-03)** | Remote Server Access (SSH) & Advanced Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
+| **[Project-4](./Task-Week-04)** | Version Control Setup with Git & GitHub in Ubuntu | `WSL Local Server`, `Git`, `GitHub` | Stage 1 | ✅ Done |
+| **[Project-5](./Task-Week-05)** | Multi-Runtime Application Deployment on Server | `Local Server`, `Node.js`, `Python`, `Go` | Stage 1 | ✅ Done |
+| **[Project-6](./Task-Week-06)** | Web Server & Reverse Proxy Configuration | `Local Server`, `Nginx`, `Node.js`, `Express.js` | Stage 1 | ✅ Done |
+| **[Project-7](./Task-Week-07)** | Cloud Computing Fundamentals & Database Deployment | `AWS`, `MySQL`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
+| **[Project-8](./Task-Week-08)** | Containerization & Automated CI/CD Pipeline | `AWS`, `Docker`, `Jenkins`, `GitHub Actions`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
+| **[Project-9](./Task-Week-09)** | Infrastructure Automation, Configuration & System Monitoring | `AWS`, `Terraform`, `Ansible`, `Prometheus`, `Grafana`, `Node Exporter` | Stage 2 | ✅ Done |
 | **[Project-10](./Task-Week-10)** | Kubernetes Cluster Setup & WaysHub Deployment | `AWS`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` | Stage 2 | ✅ Done |
-| **[Final Task](./Final%20Task)** | End-to-End Staging & Production Deployment (DumbMerch) | `AWS`, `Kubernetes`, `CI/CD`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` | Final Stage 2 | ✅ Done |
+| **[Final Task](./Final-Task)** | End-to-End Staging & Production Deployment (DumbMerch) | `AWS`, `Kubernetes`, `CI/CD`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` | Final Stage 2 | ✅ Done |
 
 ---
 
@@ -80,8 +80,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Tool | Purpose & Documentation |
 | :--- | :--- |
-| **[Trivy](../Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
-| **[SonarQube](../SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
+| **[Trivy](./Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
+| **[SonarQube](./SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
 
 ---
 
