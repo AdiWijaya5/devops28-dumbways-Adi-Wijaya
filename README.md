@@ -38,7 +38,7 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 | Project | Key Highlights & Architecture | Tech Stack |
 | :--- | :--- | :--- |
 | **[DumbMerch](./Final-Task)** | Full-stack e-commerce production & staging deployment featuring automated CI/CD pipelines, image vulnerability scanning, code quality analysis, Kubernetes orchestration, and real-time observability. | `AWS`, `Kubernetes (K3s)`, `Helm`, `CI/CD`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` |
-| **[WaysHub](./Project-10)** | Multi-service full-stack application deployment on AWS cloud using Kubernetes (K3s), Helm package management, and automated SSL/TLS routing. | `AWS`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` |
+| **[WaysHub](./Task-Week-10)** | Multi-service full-stack application deployment on AWS cloud using Kubernetes (K3s), Helm package management, and automated SSL/TLS routing. | `AWS`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` |
 
 ---
 
@@ -80,8 +80,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Tool | Purpose & Documentation |
 | :--- | :--- |
-| **[Trivy](../../Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
-| **[SonarQube](../../SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
+| **[Trivy](../Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
+| **[SonarQube](../SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
 
 ---
 
