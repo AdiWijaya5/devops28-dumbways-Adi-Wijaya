@@ -90,4 +90,4 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 * **Name:** Adi Wijaya
 * **Role:** DevOps Engineer | IT Infrastructure & Cloud Operations
 * **GitHub:** [@AdiWijaya0](https://github.com/AdiWijaya0)
-* **LinkedIn:** [Connect on LinkedIn](https://linkedin.com/in/your-linkedin-username)
+* **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/adi-wijaya-jy/)
