@@ -48,7 +48,7 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Project | Description | Tech Stack / Tools | Stage | Status |
 | :--- | :--- | :--- | :---: | :---: |
-| **[Project-1](./Task-Week-1)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
+| **[Project-1](/Task-Week-1)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
 | **[Project-2](./Task-Week-2)** | Linux Server Introduction & Basic Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
 | **[Project-3](./Task-Week-3)** | Remote Server Access (SSH) & Advanced Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
 | **[Project-4](./Task-Week-4)** | Version Control Setup with Git & GitHub in Ubuntu | `WSL Local Server`, `Git`, `GitHub` | Stage 1 | ✅ Done |
