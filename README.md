@@ -4,7 +4,7 @@
 
 ### `TECHNICAL DOCUMENTATION`
 
-`Infrastructure` • `Automation` • `Deployment` • `Configuration` • `Monitoring`
+`Infrastructure` • `Automation` • `Configuration` • `Deployment` • `Monitoring`
 
 A comprehensive collection of hands-on labs, cloud infrastructure implementations, CI/CD pipelines, and technical documentation throughout the DevOps Engineering Bootcamp.
 
@@ -37,8 +37,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Project | Key Highlights & Architecture | Tech Stack |
 | :--- | :--- | :--- |
-| **[DumbMerch](./Final-Task)** | Full-stack e-commerce production & staging deployment featuring automated CI/CD pipelines, image vulnerability scanning, code quality analysis, Kubernetes orchestration, and real-time observability. | `AWS`, `Kubernetes (K3s)`, `Helm`, `CI/CD`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` |
-| **[WaysHub](./Task-Week-10)** | Multi-service full-stack application deployment on AWS cloud using Kubernetes (K3s), Helm package management, and automated SSL/TLS routing. | `AWS`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` |
+| **[DumbMerch](./Final-Task)** | Full-stack e-commerce production & staging deployment featuring automated CI/CD pipelines, image vulnerability scanning, code quality analysis, Kubernetes orchestration, and real-time observability. | `AWS`, `GitHub`, `Docker`,  `Kubernetes (K3s)`, `Helm`, `CI/CD Jenkins`, `Trivy`, `SonarQube`, `Prometheus`, `Grafana` |
+| **[WaysHub](./Task-Week-10)** | Multi-service full-stack application deployment on AWS cloud using Kubernetes (K3s), Helm package management, and automated SSL/TLS routing. | `AWS`, `GitHub`, `Docker`, `CI/CD GitHub Actions`, `Kubernetes (K3s)`, `Helm`, `Node.js`, `Express.js` |
 
 ---
 
@@ -64,6 +64,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 ## 🛠️ Tech Stack & Core Competencies
 
+This repository demonstrates end-to-end implementation of modern DevOps and DevSecOps practices, focusing on cloud infrastructure automation, container orchestration, and continuous observability:
+
 * **Operating System:** Linux (Ubuntu / CentOS)
 * **Cloud & Infrastructure:** Amazon Web Services (AWS EC2, VPC, IAM, S3)
 * **Infrastructure as Code (IaC):** Terraform
@@ -73,6 +75,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 * **Web Server & Security:** Nginx (Reverse Proxy & Load Balancing), Cloudflare, Certbot, Cert-manager
 * **Monitoring & Observability:** Prometheus, Grafana, Node Exporter
 * **Version Control:** Git & GitHub
+
+These implementations showcase a scalable, secure, and automated deployment workflow aligned with production-grade DevOps standards.
 
 ---
 
