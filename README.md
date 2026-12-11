@@ -48,7 +48,7 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Project | Description | Tech Stack / Tools | Stage | Status |
 | :--- | :--- | :--- | :---: | :---: |
-| **[Project-1](/Task-Week-1)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
+| **[Project-1](./Task-Week-01)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
 | **[Project-2](./Task-Week-2)** | Linux Server Introduction & Basic Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
 | **[Project-3](./Task-Week-3)** | Remote Server Access (SSH) & Advanced Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
 | **[Project-4](./Task-Week-4)** | Version Control Setup with Git & GitHub in Ubuntu | `WSL Local Server`, `Git`, `GitHub` | Stage 1 | ✅ Done |
@@ -80,8 +80,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Tool | Purpose & Documentation |
 | :--- | :--- |
-| **[Trivy](./Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
-| **[SonarQube](./SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
+| **[Trivy](../Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
+| **[SonarQube](../SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
 
 ---
 
