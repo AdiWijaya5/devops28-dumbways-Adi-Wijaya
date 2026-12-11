@@ -80,8 +80,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Tool | Purpose & Documentation |
 | :--- | :--- |
-| **[Trivy](../Installing-Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
-| **[SonarQube](../Installing-SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
+| **[Trivy](./Installing-Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
+| **[SonarQube](./Installing-SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
 
 ---
 
