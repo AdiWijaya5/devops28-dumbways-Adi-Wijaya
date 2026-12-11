@@ -47,7 +47,7 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 > *Note: Click on any project link below to view step-by-step configuration files, scripts, and implementation screenshots.*
 
 | Project | Description | Tech Stack / Tools | Stage | Status |
-| :---- | :--- | :--- | :---: | :---: |
+| :----- | :--- | :--- | :---: | :---: |
 | **[Project-1](./Task-Week-01)** | DevOps Fundamentals & Lifecycle Concepts | `-` | Stage 1 | ✅ Done |
 | **[Project-2](./Task-Week-02)** | Linux Server Introduction & Basic Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
 | **[Project-3](./Task-Week-03)** | Remote Server Access (SSH) & Advanced Configuration | `WSL Local Server` | Stage 1 | ✅ Done |
