@@ -1,7 +1,7 @@
 <div align="center">
 
 # DUMBWAYS DEVOPS BOOTCAMP 
-##ADI WIJAYA
+## ADI WIJAYA
 
 ### `TECHNICAL DOCUMENTATION`
 
@@ -81,8 +81,8 @@ A comprehensive collection of hands-on labs, cloud infrastructure implementation
 
 | Tool | Purpose & Documentation |
 | :--- | :--- |
-| **[Trivy](/AdiWijaya5/Installing-Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
-| **[SonarQube](/Installing-SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
+| **[Trivy](https://github.com/AdiWijaya5/Installing-Trivy)** | Installation & usage guide for scanning container images and filesystems for security vulnerabilities (CVEs). |
+| **[SonarQube](https://github.com/AdiWijaya5/Installing-SonarQube)** | Installation & integration guide for automated static code analysis and code quality gates inside CI/CD pipelines. |
 
 ---
 
